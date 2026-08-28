@@ -1,0 +1,15 @@
+# Desktop / training + inference dependencies for the 4-wheel robot project.
+# These cover train_robot_model.py and model inference (run_robot_model.py's ML core).
+#
+# For CPU-only installs, use the PyTorch CPU wheels index:
+#   pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cpu \
+#       --extra-index-url https://pypi.org/simple
+#
+# NOTE: The on-robot scripts (main.py, run_robot_model.py) additionally require
+# Raspberry Pi hardware packages that do NOT install on a non-Pi machine and are
+# intentionally excluded here: RPi.GPIO, picamera2, pygame, opencv-python.
+torch
+torchvision
+pillow
+tqdm
+numpy
